@@ -1,0 +1,22 @@
+Add branding
+
+From: Lncvrt <lncvrtreal@gmail.com>
+
+
+---
+ src/main.rs |    2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/src/main.rs b/src/main.rs
+index cd36f10..694b604 100644
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -58,6 +58,8 @@ fn window_conf() -> Conf {
+ 
+ #[macroquad::main(window_conf)]
+ async fn main() {
++    println!("Geometry Rays HackerMode is injected!");
++
+     let app_data_dir = directories::ProjectDirs::from("com", "Geometry Rays", "Geometry Rays")
+         .expect("Could not determine the user data directory")
+         .data_dir()
