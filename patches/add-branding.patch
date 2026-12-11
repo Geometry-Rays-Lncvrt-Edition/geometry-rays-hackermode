@@ -8,7 +8,7 @@ From: Lncvrt <lncvrtreal@gmail.com>
  1 file changed, 2 insertions(+)
 
 diff --git a/src/main.rs b/src/main.rs
-index cd36f10..694b604 100644
+index b6957dc..25c9a4d 100644
 --- a/src/main.rs
 +++ b/src/main.rs
 @@ -58,6 +58,8 @@ fn window_conf() -> Conf {
